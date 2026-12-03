@@ -19,9 +19,9 @@
 
 **Title:** Detecting Localized Wear on Friction Surfaces via Concurrent Optimisation and Mutual Learning in Generative Adversarial Network
 
-**Journal:** *????* (Elsevier)
+**Journal:** *Materials Today Communications* (Elsevier)
 
-**Status:** Under Review
+**Status:** Published
 
 ## 🎯 Graphical Abstract
 
