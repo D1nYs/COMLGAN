@@ -15,7 +15,7 @@ Published in *Materials Today Communications* (Elsevier), 2026
 
 <!-- GRAPHICAL ABSTRACT GOES HERE -->
 <div align="center">
-  <img src="graphical_abstract.jpg" alt="COMLGAN Graphical Abstract" width="850">
+  <img src="graphical_abstract.jpg" alt="COMLGAN Graphical Abstract" width="350">
 </div>
 
 </div>
