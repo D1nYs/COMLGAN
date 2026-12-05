@@ -65,3 +65,52 @@
 # opencv-python>=4.5.0
 # numpy>=1.19.0
 # scikit-image>=0.18.0
+
+
+
+# COMLGAN: Concurrent Optimization Multi-task Learning GAN for Anomaly Detection on Friction Surfaces
+
+<div align="center">
+
+[![Paper](https://img.shields.io/badge/Paper-[JOURNAL_NAME]-blue.svg)](PAPER_URL)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-1.9+-red.svg)](https://pytorch.org/)
+
+**Official implementation of the paper:**  
+"[PAPER_TITLE]"  
+Published in *[JOURNAL_NAME]*, [YEAR]
+
+</div>
+
+---
+
+## 📖 Overview
+
+This repository contains the official implementation of **COMLGAN** (Concurrent Optimization Multi-task Learning Generative Adversarial Network), a novel deep learning architecture for anomaly detection and segmentation on friction surfaces. The model combines U-Net for precise segmentation with an Auxiliary Classifier GAN (AC-GAN) for robust feature learning, enabling accurate detection of wear patterns including adhesive wear, cracks, delamination, and abrasive damage.
+
+### Key Features
+
+- **Concurrent Optimization**: Joint training of U-Net and GAN with shared feature representations
+- **Multi-task Learning**: Simultaneous segmentation, classification, and reconstruction
+- **Robust Anomaly Detection**: Effective identification of surface defects in SEM imagery
+- **Interpretable Results**: Color-coded segmentation masks with class probabilities
+
+---
+
+## 📄 Publication
+
+If you use this code in your research, please cite our paper:
+
+```bibtex
+@article{YOUR_KEY,
+  title={[PAPER_TITLE]},
+  author={[AUTHOR_NAMES]},
+  journal={[JOURNAL_NAME]},
+  volume={[VOLUME]},
+  number={[NUMBER]},
+  pages={[PAGES]},
+  year={[YEAR]},
+  publisher={[PUBLISHER]},
+  doi={[DOI]}
+}
